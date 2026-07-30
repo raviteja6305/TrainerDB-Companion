@@ -1,0 +1,28 @@
+.tdb-companion-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  z-index: 9999;
+}
+
+.tdb-bookmark-btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.tdb-bookmark-btn:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.tdb-bookmark-btn.tdb-active {
+  background-color: #059669;
+}

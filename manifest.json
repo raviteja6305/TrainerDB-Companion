@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "TrainerDB Companion",
+  "version": "1.0.0",
+  "description": "Shortlist chess coaches, take custom notes, and export trainer data on TrainerDB.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://*.trainerdb.com/*",
+    "http://*.trainerdb.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TrainerDB Companion"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.trainerdb.com/*",
+        "http://*.trainerdb.com/*"
+      ],
+      "css": ["content.css"],
+      "js": ["content.js"]
+    }
+  ]
+}
